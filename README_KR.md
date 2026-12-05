@@ -365,6 +365,7 @@ PCA 두 축이 전체 분산의 88.0%를 설명합니다. 군집화에 쓰지 �
 
 ```
 .
+├── Mini_Report_Jungyou_Ha        #보고서
 ├── README.md            # 영어
 ├── README_KR.md         # 한국어
 └── Incheon_Analysis.ipynb   # 전체 분석 (Google Colab)
