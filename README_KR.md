@@ -4,7 +4,6 @@
 
 [English](README.md) | **한국어**
 
-> CDS 230 · Exam 2 Extra Credit #2
 > 알고리즘: K-Means Clustering (scikit-learn) · 환경: Google Colab (Python 3)
 
 ---
